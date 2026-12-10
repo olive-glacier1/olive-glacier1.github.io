@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花豆传媒视频在线mv_花豆传媒音乐影像作品_花豆传媒在线MV观看与艺人动态</title>
+<meta name="description" content="花豆传媒视频在线mv官方频道，集中呈献花豆传媒出品的音乐影像作品、幕后花絮与艺人动态，支持在线浏览、筛选、收藏与分享，感受花豆传媒影像的创作表达。">
+<meta name="keywords" content="花豆传媒视频在线mv,花豆传媒,音乐影像,在线MV,艺人动态">
+<meta name="author" content="花豆传媒">
+<meta name="theme-color" content="#2c4a7c">
+<link rel="canonical" href="https://www.huadou-media.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "花豆传媒",
+  "alternateName": "花豆传媒视频在线mv",
+  "url": "https://www.huadou-media.example/",
+  "description": "花豆传媒是以音乐影像创作为核心的内容品牌，持续推出视频在线MV作品与幕后记录。",
+  "slogan": "让每一段旋律被看见",
+  "sameAs": [
+    "https://www.huadou-media.example/mv"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2c4a7c;
+  --brand-2:#3f6aa8;
+  --accent:#e0703f;
+  --accent-2:#f4a26a;
+  --ink:#1e2530;
+  --ink-2:#4a5568;
+  --line:#dfe4ec;
+  --bg:#f4f6fa;
+  --bg-soft:#e9eef7;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(44,74,124,.10);
+  --shadow-lg:0 16px 40px rgba(44,74,124,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;transition:color .25s;}
+a:hover{color:var(--accent);}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+h1,h2,h3{line-height:1.35;color:var(--ink);}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.9vw,1.9rem);margin-bottom:.6em;}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* ============ Header ============ */
+header.site-head{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 12px rgba(44,74,124,.05);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;height:66px;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.5px;white-space:nowrap;}
+.logo .dot{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 55%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+nav.main-nav ul{display:flex;list-style:none;gap:.4rem;align-items:center;}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.93rem;
+  color:var(--ink-2);font-weight:500;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--bg-soft);color:var(--brand);outline:none;}
+nav.main-nav a:focus-visible{box-shadow:0 0 0 2px var(--brand-2);}
+.nav-toggle{
+  display:none;background:var(--bg-soft);border:1px solid var(--line);
+  border-radius:9px;padding:.4rem .6rem;cursor:pointer;color:var(--brand);
+  font-size:1.15rem;line-height:1;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(circle at 82% 12%, rgba(224,112,63,.42), transparent 46%),
+    radial-gradient(circle at 12% 88%, rgba(63,106,168,.55), transparent 52%),
+    linear-gradient(140deg,#1c2f52 0%,#2c4a7c 46%,#3a5f92 100%);
+  padding:clamp(3rem,7vw,5.2rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:280px;
+  background:radial-gradient(ellipse at center, rgba(255,255,255,.10), transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;position:relative;z-index:2;}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:99px;padding:.28rem .9rem;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+  color:#f6d9c8;
+}
+.hero h1{color:#fff;margin-bottom:.7rem;}
+.hero h1 .hl{color:var(--accent-2);}
+.hero p.lead{font-size:clamp(.98rem,1.9vw,1.12rem);color:#d5e0f0;max-width:36em;margin-bottom:1.5rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:10px;
+  padding:.68rem 1.35rem;font-size:.95rem;font-weight:600;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,112,63,.35);}
+.btn-primary:hover{background:#c95f31;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;}
+.hero-stats li strong{display:block;font-size:1.45rem;color:#fff;font-weight:800;line-height:1.2;}
+.hero-stats li span{font-size:.82rem;color:#bfcfe6;letter-spacing:.5px;}
+.hero-visual{position:relative;}
+.hero-visual .frame{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(10,22,45,.45);
+  border:1px solid rgba(255,255,255,.18);background:#16233d;
+  aspect-ratio:16/10;
+}
+.hero-visual .frame img{width:100%;height:100%;object-fit:cover;}
+.hero-visual .badge{
+  position:absolute;bottom:-16px;left:-14px;background:#fff;color:var(--brand);
+  border-radius:12px;padding:.6rem .95rem;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:.5rem;
+}
+.hero-visual .badge .pulse{
+  width:9px;height:9px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 0 rgba(224,112,63,.6);animation:pulse 2.2s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(224,112,63,.55);}
+  70%{box-shadow:0 0 0 12px rgba(224,112,63,0);}
+  100%{box-shadow:0 0 0 0 rgba(224,112,63,0);}
+}
+
+/* ============ 通用 section 标题 ============ */
+.sec-head{max-width:44em;margin-bottom:clamp(1.5rem,3vw,2.2rem);}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-2);font-size:.98rem;}
+
+/* ============ 关于品牌 ============ */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.about-text p{color:var(--ink-2);margin-bottom:1rem;}
+.about-list{list-style:none;display:grid;gap:.7rem;margin-top:1.2rem;}
+.about-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);}
+.about-list .tick{
+  flex:0 0 auto;width:22px;height:22px;border-radius:7px;background:var(--bg-soft);
+  color:var(--brand);display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.15rem;
+}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-img img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* ============ 作品区（筛选 + 卡片） ============ */
+.work-toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:99px;padding:.36rem 1rem;font-size:.86rem;cursor:pointer;
+  transition:all .22s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px);}
+.tag-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(44,74,124,.28);}
+.search-wrap{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.38rem .7rem;}
+.search-wrap:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(63,106,168,.16);}
+.search-wrap input{
+  border:none;outline:none;font-size:.9rem;font-family:inherit;background:transparent;
+  width:min(46vw,190px);color:var(--ink);
+}
+.search-wrap .ico{color:var(--brand-2);font-size:.95rem;}
+.work-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));
+  gap:clamp(1rem,2.4vw,1.6rem);
+}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid rgba(223,228,236,.8);
+  transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--bg-soft);}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-cat{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,47,82,.86);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:6px;letter-spacing:.5px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.02rem;margin-bottom:.4rem;}
+.card-body .desc{font-size:.86rem;color:var(--ink-2);flex:1;margin-bottom:.85rem;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px dashed var(--line);padding-top:.7rem;}
+.like-btn{
+  background:transparent;border:none;cursor:pointer;font-family:inherit;
+  color:var(--ink-2);font-size:.84rem;display:inline-flex;align-items:center;gap:.32rem;
+  padding:.2rem .4rem;border-radius:6px;transition:color .2s,background .2s;
+}
+.like-btn:hover{color:var(--accent);background:#fdf1ea;}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.like-btn.liked{color:var(--accent);font-weight:700;}
+.views{font-size:.8rem;color:#8a95a6;letter-spacing:.3px;}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.4rem 1rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.95rem;
+}
+
+/* ============ 创作理念 ============ */
+.idea{background:linear-gradient(180deg,var(--bg-soft),#f7f9fc);}
+.idea-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;}
+.idea-item{
+  background:#fff;border-radius:var(--radius);padding:1.4rem 1.3rem;border:1px solid rgba(223,228,236,.9);
+  transition:transform .25s,box-shadow .25s;
+}
+.idea-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.idea-item .num{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+.idea-item h3{margin-bottom:.4rem;}
+.idea-item p{font-size:.9rem;color:var(--ink-2);}
+
+/* ============ 资讯 ============ */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid rgba(223,228,236,.9);border-radius:var(--radius);
+  padding:1.1rem 1.25rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  transition:border-color .25s,box-shadow .25s,transform .25s;
+}
+.news-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow);transform:translateX(4px);}
+.news-date{
+  background:var(--bg-soft);border-radius:10px;padding:.5rem .7rem;text-align:center;
+  color:var(--brand);font-weight:800;line-height:1.15;min-width:64px;
+}
+.news-date span{display:block;font-size:.68rem;color:var(--ink-2);font-weight:600;letter-spacing:1px;}
+.news-date strong{font-size:1.12rem;}
+.news-item h3{font-size:.98rem;margin-bottom:.2rem;}
+.news-item p{font-size:.85rem;color:var(--ink-2);margin:0;}
+.news-tag{font-size:.74rem;background:#fdf1ea;color:var(--accent);border-radius:99px;padding:.22rem .7rem;white-space:nowrap;font-weight:600;}
+
+/* ============ FAQ ============ */
+.faq{background:linear-gradient(180deg,#f7f9fc,var(--bg-soft));}
+.faq-list{display:grid;gap:.75rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid rgba(223,228,236,.95);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font-family:inherit;
+  font-size:.97rem;font-weight:600;color:var(--ink);padding:1rem 1.15rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:color .2s,background .2s;
+}
+.faq-q:hover{color:var(--brand);background:#fafbfe;}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px;}
+.faq-q .sign{color:var(--accent);font-size:1.15rem;font-weight:800;transition:transform .3s;flex:0 0 auto;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .38s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:340px;}
+.faq-a p{font-size:.9rem;color:var(--ink-2);padding-bottom:1rem;}
+
+/* ============ 订阅 / 互动 ============ */
+.subscribe{
+  background:linear-gradient(135deg,#22395e,#2c4a7c 55%,#3a5f92);
+  color:#fff;border-radius:var(--radius);
+  padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.subscribe h2{color:#fff;margin-bottom:.5rem;}
+.subscribe p{color:#cddaec;font-size:.95rem;margin-bottom:1rem;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 200px;min-width:0;border-radius:10px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;padding:.66rem .9rem;font-size:.92rem;font-family:inherit;
+  outline:none;transition:border-color .25s,background .25s;
+}
+.sub-form input::placeholder{color:#b9c9e0;}
+.sub-form input:focus{border-color:var(--accent-2);background:rgba(255,255,255,.2);}
+.sub-note{font-size:.8rem;color:#a9bcd6;margin-top:.7rem;}
+
+/* ============ Footer ============ */
+footer.site-foot{background:#182a47;color:#c3d0e3;padding:2.8rem 0 1.4rem;font-size:.9rem;}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:2rem;}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem;}
+.foot-brand p{font-size:.86rem;color:#9fb2cc;max-width:26em;}
+.foot-col h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;letter-spacing:.5px;}
+.foot-col ul{list-style:none;display:grid;gap:.45rem;}
+.foot-col a{color:#a9bcd6;font-size:.86rem;}
+.foot-col a:hover{color:var(--accent-2);}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;
+  font-size:.8rem;color:#8296b3;
+}
+.foot-bottom a{color:#a9bcd6;}
+
+/* ============ 回到顶部 ============ */
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:var(--shadow-lg);
+  display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateY(14px);
+  transition:opacity .3s,transform .3s,visibility .3s,background .25s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#toTop:hover{background:var(--accent);}
+#toTop:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;}
+
+/* ============ Toast ============ */
+#toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);
+  background:rgba(30,37,48,.94);color:#fff;padding:.62rem 1.15rem;border-radius:10px;
+  font-size:.88rem;z-index:200;opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .3s,transform .3s,visibility .3s;box-shadow:var(--shadow-lg);white-space:nowrap;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{max-width:560px;}
+  .about-grid{grid-template-columns:1fr;}
+  .subscribe{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main-nav{
+    position:absolute;top:66px;left:0;right:0;background:rgba(255,255,255,.98);
+    border-bottom:1px solid var(--line);box-shadow:0 12px 26px rgba(44,74,124,.12);
+    max-height:0;overflow:hidden;transition:max-height .36s ease;
+  }
+  nav.main-nav.open{max-height:420px;}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.25rem;}
+  nav.main-nav a{padding:.65rem .8rem;font-size:.95rem;}
+  .hero-stats{gap:1.1rem;}
+  .hero-visual .badge{left:auto;right:8px;bottom:-14px;}
+  .work-toolbar{flex-direction:column;align-items:stretch;}
+  .search-wrap input{width:100%;}
+  .search-wrap{width:100%;}
+  .news-item{grid-template-columns:auto 1fr;gap:.8rem;}
+  .news-tag{grid-column:2;justify-self:start;}
+  .foot-grid{grid-template-columns:1fr;gap:1.3rem;}
+}
+@media (max-width:420px){
+  .hero-stats li strong{font-size:1.2rem;}
+  .btn{padding:.62rem 1.05rem;font-size:.9rem;}
+  .card-body h3{font-size:.97rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="logo" href="#top" aria-label="花豆传媒首页">
+      <span class="dot" aria-hidden="true">花</span><span>花豆传媒</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#works">在线MV</a></li>
+        <li><a href="#idea">创作理念</a></li>
+        <li><a href="#news">影像资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">花豆传媒 · 音乐影像官方频道</span>
+        <h1 id="heroTitle">花豆传媒视频在线mv<br><span class="hl">让每一段旋律被看见</span></h1>
+        <p class="lead">花豆传媒视频在线mv以音乐影像为表达载体，从街角光影到舞台中央，把旋律、人物与城市气息编织成可反复观看的画面。这里汇集花豆传媒出品的MV作品、幕后花絮与艺人动态，随时在线打开，感受每一帧的情绪流动。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览在线MV作品</a>
+          <a class="btn btn-ghost" href="#idea">了解创作理念</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>160+</strong><span>影像作品</span></li>
+          <li><strong>48</strong><span>合作音乐人</span></li>
+          <li><strong>3200万</strong><span>累计观看</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1200&q=70" alt="花豆传媒视频在线mv拍摄现场，歌手在暖色灯光下录制音乐影像" loading="eager" width="1200" height="750">
+        </div>
+        <div class="badge"><span class="pulse" aria-hidden="true"></span>本季新作持续上线</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 品牌介绍 ================= -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Brand Story</span>
+        <h2 id="aboutTitle">关于花豆传媒：把歌做成看得见的叙事</h2>
+        <p>花豆传媒是一家专注于音乐影像创作的内容品牌，围绕花豆传媒视频在线mv的完整链路，从选题、分镜到拍摄与调色，形成稳定的创作方法。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>花豆传媒起步于一支小型影像团队，最初只为几首独立作品拍摄现场记录，后来逐渐把镜头对准更丰富的音乐表达。我们相信，一首歌在耳机里是私人的，而当它被拍成影像，就有了公共的情绪入口。花豆传媒视频在线mv所做的，正是把这种入口做宽、做稳、做细。</p>
+          <p>团队目前由导演组、摄影组、后期组与音乐企划组成，常驻多个城市取景，擅长在真实街区、自然光线与舞台灯光之间切换语汇。从作品企划到成片上线，花豆传媒保持统一的视觉规范与叙事节奏，让每支音乐影像都能被清楚辨认，又各自保有性格。</p>
+          <p>我们不以数量取胜，而是把每一支花豆传媒视频在线mv当作一次完整的表达练习：先理解作品，再寻找画面，最后用剪辑把情绪推到位。这也是许多音乐人愿意与花豆传媒长期合作的原因。</p>
+          <ul class="about-list">
+            <li><span class="tick" aria-hidden="true">✓</span><span>统一企划与视觉规范，作品辨识度清晰</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>导演、摄影、后期一体化协作，减少沟通损耗</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>多城市实地取景，画面有真实生活质感</span></li>
+            <li><span class="tick" aria-hidden="true">✓</span><span>成片适配多终端在线观看，加载轻快</span></li>
+          </ul>
+        </div>
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=1000&q=70" alt="花豆传媒视频在线mv团队的拍摄与后期制作工作场景" loading="lazy" width="1000" height="750">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 在线MV作品 ================= -->
+  <section id="works" aria-labelledby="worksTitle" style="background:#fbfcfe;">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Online MV Works</span>
+        <h2 id="worksTitle">花豆传媒视频在线mv作品集</h2>
+        <p>按题材筛选或直接搜索，快速找到你想看的花豆传媒音乐影像；点击心形即可为你喜欢的作品留下一次支持。</p>
+      </div>
+
+      <div class="work-toolbar">
+        <div class="tags" role="group" aria-label="按题材筛选作品">
+          <button class="tag-btn active" data-cat="all" type="button">全部</button>
+          <button class="tag-btn" data-cat="城市" type="button">城市叙事</button>
+          <button class="tag-btn" data-cat="舞台" type="button">舞台现场</button>
+          <button class="tag-btn" data-cat="自然" type="button">自然影像</button>
+          <button class="tag-btn" data-cat="幕后" type="button">幕后记录</button>
+        </div>
+        <div class="search-wrap">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label class="sr-only" for="workSearch">搜索花豆传媒视频在线mv作品</label>
+          <input id="workSearch" type="search" placeholder="搜索作品名称或音乐人" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+        <article class="card" data-cat="城市">
+          <div class="card-media">
+            <span class="card-cat">城市叙事</span>
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="花豆传媒视频在线mv城市夜行篇，霓虹街景中的音乐影像画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《夜行地图》城市影像篇</h3>
+            <p class="desc">以午夜街道为舞台，跟随歌手的脚步穿过便利店、天桥与末班车，把城市的孤独拍成温柔。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">1284</span> 喜欢</button>
+              <span class="views">12.6万 次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="舞台">
+          <div class="card-media">
+            <span class="card-cat">舞台现场</span>
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="花豆传媒视频在线mv舞台现场篇，聚光灯下歌手演唱的影像" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《回声之后》舞台现场篇</h3>
+            <p class="desc">一次完整的现场收音与多机位记录，保留呼吸、换气与鼓点的真实起伏，舞台情绪层层推进。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">962</span> 喜欢</button>
+              <span class="views">9.8万 次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="自然">
+          <div class="card-media">
+            <span class="card-cat">自然影像</span>
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="花豆传媒视频在线mv山海之间篇，晨雾中的山脊与自然光影" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《山海之间》自然影像篇</h3>
+            <p class="desc">清晨出发，沿山脊与海岸线拍摄，用自然光的变化对应歌曲由静到动的情绪转折。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">1436</span> 喜欢</button>
+              <span class="views">15.2万 次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="幕后">
+          <div class="card-media">
+            <span class="card-cat">幕后记录</span>
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="花豆传媒视频在线mv幕后记录篇，录音棚内的调音台与制作过程" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《录制之间》幕后记录篇</h3>
+            <p class="desc">从编曲小样到人声录制，记录一首歌在录音棚里被反复打磨的七十二小时。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">748</span> 喜欢</button>
+              <span class="views">6.4万 次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市">
+          <div class="card-media">
+            <span class="card-cat">城市叙事</span>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="花豆传媒视频在线mv天台来信篇，城市高处俯瞰的黄昏画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《天台来信》都会情绪篇</h3>
+            <p class="desc">黄昏的天台、晾晒的衣物与远处的楼群，一首关于告别的歌获得具体的生活容器。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">1105</span> 喜欢</button>
+              <span class="views">10.3万 次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="舞台">
+          <div class="card-media">
+            <span class="card-cat">舞台现场</span>
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=70" alt="花豆传媒视频在线mv台下观众篇，音乐节人群与灯光的影像" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《人海同频》音乐节现场篇</h3>
+            <p class="desc">把镜头交给台下，记录陌生人因同一段副歌同时抬头的瞬间，现场感扑面而来。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">1588</span> 喜欢</button>
+              <span class="views">18.7万 次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="自然">
+          <div class="card-media">
+            <span class="card-cat">自然影像</span>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="花豆传媒视频在线mv雾中行走篇，森林雾气中的光影与人物剪影" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《雾中行走》森林光影篇</h3>
+            <p class="desc">低饱和度的绿色调与慢速跟拍，呈现一首慢歌里若有若无的漂浮感。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">693</span> 喜欢</button>
+              <span class="views">5.9万 次观看</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="幕后">
+          <div class="card-media">
+            <span class="card-cat">幕后记录</span>
+            <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=800&q=70" alt="花豆传媒视频在线mv分镜讨论篇，团队围坐讨论拍摄方案" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>《分镜之前》企划记录篇</h3>
+            <p class="desc">从一句话概念到完整分镜表，记录花豆传媒视频在线mv在开机前最安静也最关键的一周。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span><span class="num">524</span> 喜欢</button>
+              <span class="views">4.2万 次观看</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>暂未找到匹配的花豆传媒视频在线mv作品，换个关键词或切换题材试试。</p>
+    </div>
+  </section>
+
+  <!-- ================= 创作理念 ================= -->
+  <section id="idea" class="idea" aria-labelledby="ideaTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Creative Approach</span>
+        <h2 id="ideaTitle">花豆传媒影像的四步创作法</h2>
+        <p>每支花豆传媒视频在线mv都沿着同一套流程推进，稳定产出的同时保留创作者的呼吸空间。</p>
+      </div>
+      <div class="idea-grid">
+        <div class="idea-item">
+          <span class="num">01</span>
+          <h3>先听懂，再动镜头</h3>
+          <p>企划阶段会反复听歌，记录情绪曲线与关键歌词，先确定影像要说的一件事，再讨论具体画面，避免为美感牺牲叙事。</p>
+        </div>
+        <div class="idea-item">
+          <span class="num">02</span>
+          <h3>真实场景优先</h3>
+          <p>尽量在真实街区、真实天气中拍摄，减少过度布景。自然光与人流带来的偶然性，往往是花豆传媒视频在线mv最动人的部分。</p>
+        </div>
+        <div class="idea-item">
+          <span class="num">03</span>
+          <h3>节奏服务情绪</h3>
+          <p>剪辑不以炫技为目标，而是逐段对照歌曲的呼吸点。何时停顿、何时加速，都由那一刻的情绪决定。</p>
+        </div>
+        <div class="idea-item">
+          <span class="num">04</span>
+          <h3>为在线观看优化</h3>
+          <p>成片在压缩、调色与字幕上做多端适配，保证手机、平板与桌面端观看时的清晰度与加载体验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 资讯 ================= -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">Newsroom</span>
+        <h2 id="newsTitle">花豆传媒影像资讯</h2>
+        <p>作品上线、企划进展与合作动态，同步记录花豆传媒视频在线mv的每一次更新。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><span>DEC</span><strong>03</strong></div>
+          <div>
+            <h3>《夜行地图》城市影像篇上线，夜间拍摄心得公开</h3>
+            <p>摄制组分享如何在低照度街道保持画面干净，并完整保留霓虹的色彩层次。</p>
+          </div>
+          <span class="news-tag">新作上线</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><span>NOV</span><strong>26</strong></div>
+          <div>
+            <h3>花豆传媒视频在线mv冬季企划启动，新增三组影像风格</h3>
+            <p>本次企划将加入雪景、室内静物与长镜头行走三类视觉方案，预计年末陆续上线。</p>
+          </div>
+          <span class="news-tag">企划进展</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><span>NOV</span><strong>18</strong></div>
+          <div>
+            <h3>《山海之间》自然影像篇入围年度音乐影像展映</h3>
+            <p>作品以自然光变化对应歌曲情绪转折，获展映单元推荐，并将在多地巡回放映。</p>
+          </div>
+          <span class="news-tag">作品荣誉</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><span>NOV</span><strong>07</strong></div>
+          <div>
+            <h3>幕后记录篇上线，完整呈现录音棚七十二小时</h3>
+            <p>从编曲小样到人声叠录，花豆传媒视频在线mv首次公开完整录音过程与团队工作方式。</p>
+          </div>
+          <span class="news-tag">幕后记录</span>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><span>OCT</span><strong>29</strong></div>
+          <div>
+            <h3>与多位独立音乐人达成影像合作计划</h3>
+            <p>新一季合作将覆盖民谣、电子与器乐方向，花豆传媒负责企划与影像制作全流程。</p>
+          </div>
+          <span class="news-tag">合作动态</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section id="faq" class="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faqTitle">关于花豆传媒视频在线mv的常见问题</h2>
+        <p>观看、合作与内容相关的问题，集中在这里回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">花豆传媒视频在线mv可以在哪些设备上观看？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面已针对手机、平板与桌面电脑做响应式适配，通过浏览器即可直接浏览作品集。影像资源经过多端压缩优化，在移动网络环境下也能保持较流畅的加载体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品集里的喜欢按钮有什么作用？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>喜欢按钮用于表达你对某支花豆传媒视频在线mv的偏好，点击后数字会即时变化，再次点击可取消。团队会参考这些反馈安排后续企划与推荐顺序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何与花豆传媒合作拍摄音乐影像？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过页面底部的联系邮箱提交作品小样与影像设想，说明歌曲风格、希望呈现的情绪与大致档期。企划组会在一周内回复，并安排一次线上沟通确认方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新作品一般多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规节奏为每月上线两到三支花豆传媒视频在线mv，特殊企划期间会集中发布。具体上线时间会提前在影像资讯板块公布，订阅提醒可第一时间获知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面内容会使用我的浏览偏好吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>筛选、搜索与喜欢状态仅在当前页面内生效，用于改善浏览体验，不会上传或长期保存。刷新页面后状态会恢复初始，可放心试用各项互动功能。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 订阅 / 联系 ================= -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <span class="sec-kicker" style="color:var(--accent-2);">Stay Tuned</span>
+          <h2 id="contactTitle">订阅花豆传媒影像更新</h2>
+          <p>留下邮箱，新一支花豆传媒视频在线mv上线时，我们会第一时间告知你。也可以直接写信谈合作，我们认真读每一封。</p>
+          <p style="font-size:.9rem;color:#dbe6f4;">合作邮箱：hello@huadou-media.example</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label class="sr-only" for="subEmail">你的邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="填写你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+          <p class="sub-note">仅用于作品上线提醒，可随时退订。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="dot" aria-hidden="true">花</span><span>花豆传媒</span></div>
+        <p>花豆传媒专注音乐影像创作，以花豆传媒视频在线mv连接旋律与画面，让作品被更长久地看见。</p>
+      </div>
+      <div class="foot-col">
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#works">在线MV作品</a></li>
+          <li><a href="#idea">创作理念</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#news">影像资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作联系</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>关注</h3>
+        <ul>
+          <li><a href="#top">回到页首</a></li>
+          <li><a href="#works">最新作品</a></li>
+          <li><a href="#contact">订阅提醒</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 花豆传媒 · 花豆传媒视频在线mv 官方页面</span>
+      <span><a href="#top">顶部</a> · <a href="#contact">联系我们</a></span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 ---------- */
+  var likeBtns = document.querySelectorAll('.like-btn');
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var count = parseInt(numEl.textContent, 10) || 0;
+      if(liked){
+        count = Math.max(0, count - 1);
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        heart.textContent = '♡';
+        showToast('已取消喜欢');
+      }else{
+        count = count + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        heart.textContent = '♥';
+        showToast('已记录你的喜欢');
+      }
+      numEl.textContent = count;
+    });
+  });
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeCat === 'all') || (card.getAttribute('data-cat') === activeCat);
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      if(catOk && kwOk){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    emptyHint.hidden = visible !== 0;
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  var faqQs = document.querySelectorAll('.faq-q');
+  faqQs.forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 订阅 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      showToast('请填写有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，新作上线将通知你');
+    subEmail.value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      if(window.scrollY > 420){
+        toTop.classList.add('show');
+      }else{
+        toTop.classList.remove('show');
+      }
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  onScroll();
+})();
+</script>
+</body>
+  </html>
